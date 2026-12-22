@@ -13,6 +13,7 @@ App Android para acompanhar investimentos na B3 e nos EUA, com técnicas de aná
 - **O que fazer agora:** sinais por perfil (conservador, moderado, arrojado) que combinam preço em baixa ou em alta com a qualidade da empresa.
 - **Técnicas:** Buffett Clássico, Fosso Tropical, Renda com Fosso, Qualidade a Preço Justo, Bituca de Cigarro e Checklist Buy and Hold, além de um assistente para montar a sua.
 - **Análise:** gráficos, indicadores técnicos e fundamentalistas, dividendos e preço justo (fluxo de caixa descontado, Graham, Bazin e Gordon).
+- **Comunidade:** converse sobre ativos e temas usando só um apelido, sem e-mail nem senha.
 - **Ferramentas:** rankings, comparador, notícias, carteiras de gurus (13F da SEC), cripto, agenda e calculadoras.
 - **IA (opcional):** conversa e relatórios com o Gemini, usando a sua própria chave.
 
@@ -29,7 +30,9 @@ O Omaha procura versões novas aqui no GitHub e confere cada arquivo antes de in
 
 ## Privacidade
 
-- A carteira fica no aparelho e entra no backup do Android, se ele estiver ativado. Não há conta do Omaha, anúncios nem telemetria.
+- A carteira fica no aparelho e entra no backup do Android, se ele estiver ativado. Não há conta do Omaha.
+- O app exibe um banner do Google AdMob no rodapé. O Google coleta dados do aparelho para isso, como o identificador de publicidade, o endereço IP e a interação com os anúncios. O Omaha não envia ao AdMob a carteira nem os extratos.
+- Se você entrar na comunidade, o apelido e o que você publicar ficam no Firebase, do Google, visíveis para os participantes. Não publique dados pessoais.
 - O login da B3 é digitado direto no site oficial. O app não lê nem guarda a senha.
 - Os extratos são lidos no aparelho.
 - O app consulta serviços externos (Yahoo Finance, Banco Central, SEC, GitHub, Google Notícias e portais) com os ativos ou termos que você pesquisa. Se você configurar a IA, o contexto da carteira é enviado ao Gemini.
@@ -38,7 +41,6 @@ O Omaha procura versões novas aqui no GitHub e confere cada arquivo antes de in
 
 - A B3 não oferece API aberta para pessoa física, então não há sincronização automática em segundo plano. Os negócios costumam aparecer na B3 no dia útil seguinte.
 - O saldo em dinheiro da corretora não vem nos extratos.
-- A comunidade ainda não tem um servidor público.
 
 Este repositório distribui só o aplicativo; o código não é público.
 
